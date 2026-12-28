@@ -240,8 +240,6 @@ func (ds *Datastore) Commit(ctx context.Context) error {
 		}
 		return err
 	}
-	ctx = context.WithValue(ctx, "tx", nil)
-
 	return nil
 }
 
